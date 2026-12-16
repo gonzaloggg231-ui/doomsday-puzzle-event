@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071a47">
+<title>Avengers Doomsday · Fortnite Puzzle Event</title>
+<meta name="description" content="How to activate the puzzle event in Fortnite. A fan-made Avengers Doomsday guide for TikTok.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='27' font-size='27'%3E🧩%3C/text%3E%3C/svg%3E">
+<script>
+  // Pega aquí el enlace final cuando esté disponible. Vacío mantiene la vista previa.
+  const DESTINO = "https://gamerlito77.como-saber.com/";
+  const ua = navigator.userAgent || "";
+  const inApp = /TikTok|musical_ly|BytedanceWebview|ByteLocale|Instagram|FBAN|FBAV|Snapchat|; wv\)/i.test(ua);
+  const preview = new URLSearchParams(location.search).get("guia")==="1";
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1);
+  let destination="";
+  try {
+    const target=new URL(DESTINO);
+    if(target.protocol==="https:" && target.origin+target.pathname!==location.origin+location.pathname) destination=target.href;
+  } catch {}
+  if(destination && !inApp && !preview && location.protocol!=="file:") location.replace(destination);
+</script>
+<style>
+@font-face{font-family:Battle;src:url(game.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Barlow;src:url(barlow.woff2) format("woff2");font-weight:500 900;font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{color-scheme:dark;--ink:#07271e;--time:6.6s;--acid:#b3ff56}
+body{margin:0;min-height:100svh;color:#fff;background:radial-gradient(ellipse at 21% 18%,#12644080,transparent 54%),radial-gradient(ellipse at 84% 90%,#095a424a,transparent 46%),linear-gradient(140deg,#06251e,#031411 70%);font:700 1rem/1.4 Barlow,system-ui,sans-serif;display:grid;place-items:center;isolation:isolate}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(#88ffb42b 1.2px,transparent 1.6px) 0 0/9px 9px;mask-image:linear-gradient(128deg,#000,transparent 34%,transparent 67%,#000);pointer-events:none}
+button,a{font:inherit;color:inherit;touch-action:manipulation;cursor:pointer;text-decoration:none}
+button{background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #75ffed;outline-offset:3px}
+[hidden]{display:none!important}
+main{width:min(100%,535px);padding:max(14px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;gap:12px;margin:0 2px 12px;min-height:40px}
+.brand{font:400 2rem/1 Battle,Impact,sans-serif;transform:skew(-6deg)}
+.tag{font-size:.875rem;letter-spacing:.13em;color:#bae8ce;border-left:1px solid #bdffcf66;padding-left:12px}
+#lang{margin-left:auto;position:relative;border-radius:8px;font-size:.9rem;padding:4px 10px;border:1px solid #9bdbb977;color:#d5ffe0;background:#143e30}
+#lang:before{content:"";position:absolute;inset:-7px -3px}
+#lang:hover{background:#286145}
+.pointer{position:fixed;top:0;right:8px;z-index:10;display:flex;flex-direction:column;align-items:flex-end;animation:bob .8s ease-in-out infinite;will-change:transform;pointer-events:none}
+.pointer svg{width:42px;height:38px;margin-right:3px;filter:drop-shadow(0 2px 2px #05123988)}
+.pointer span{background:#ffed35;color:var(--ink);font-size:.81rem;letter-spacing:.04em;padding:2px 9px;border-radius:6px;transform:rotate(-4deg)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(12px)}}
+.arrow path{fill:#ff414c;stroke:white;stroke-width:3.4;stroke-linejoin:round}
+.hero{display:block;width:100%;height:auto;border:1px solid #98eb8273;border-radius:18px;box-shadow:0 10px 35px #0005,0 0 35px #94ff4110}
+h1{text-align:center;font:400 clamp(1.75rem,9vw,2.85rem)/1.01 Battle,Impact,sans-serif;text-transform:uppercase;transform:skew(-5deg);margin:21px 0 8px;letter-spacing:.005em;text-shadow:0 3px 1px #001f18}
+h1 span{color:var(--acid)}
+.sub{text-align:center;color:#c9e6d8;margin:0 0 17px;font-size:1.06rem}
+.hero{position:relative;overflow:hidden;aspect-ratio:16/9;background:#021910;isolation:isolate}
+.hero>*{position:absolute}
+.sky{inset:0;background:url(space.webp) center/cover;filter:hue-rotate(-76deg) saturate(1.3) brightness(1.25)}
+.glow{inset:0;background:radial-gradient(ellipse at 75% 38%,#ecff8b 0%,#91ff4eb8 12%,transparent 34%),radial-gradient(ellipse at 27% 49%,#000c0bcd,transparent 65%),linear-gradient(0deg,#001909aa,transparent 24%)}
+.doom{width:80%;left:31%;top:1%;filter:drop-shadow(0 0 2px #cdff9d) drop-shadow(0 0 13px #76fe69aa) contrast(1.1) brightness(1.15)}
+.art{inset:0;width:100%;height:100%}
+.tiles{filter:drop-shadow(0 0 12px #51ff66) drop-shadow(0 4px 3px #002413)}
+.logo{filter:drop-shadow(1px 6px 4px #000) drop-shadow(0 0 12px #002509)}
+
+
+.guide{position:relative;background:#eefaf6;color:var(--ink);border:1px solid #c9f6de;border-radius:17px;overflow:hidden;box-shadow:0 10px 30px #010a2e30}
+.bar{display:flex;align-items:center;padding:0 15px;gap:8px;background:white;height:46px}
+.bar svg,.btn svg{width:21px;height:21px;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.bar strong{font-size:.875rem}
+.dots{margin-left:auto;font-size:1.35rem;letter-spacing:.09em;line-height:1;font-weight:900}
+.demo{position:relative;min-height:146px;display:grid;overflow:hidden;background:linear-gradient(110deg,#e4f6ef,#f8fbfa)}
+.steps{height:100%;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:22px 18px}
+.step{display:flex;align-items:center;gap:12px;font-weight:750;font-size:1.02rem}
+.step b{display:grid;place-items:center;background:#037550;border-radius:50%;width:31px;height:31px;color:white;flex:none}
+.step strong{color:#00744f}
+.dim{position:absolute;inset:0;background:#0d1e41;opacity:0;animation:dim var(--time) infinite}
+.sheet{position:absolute;inset:auto 0 0;background:#fff;border-radius:18px 18px 0 0;padding:6px 0 4px;transform:translateY(105%);animation:sheet var(--time) infinite}
+.sheet:before{content:"";background:#c8d1df;height:4px;width:36px;display:block;margin:0 auto 4px;border-radius:4px}
+.sheet div{display:flex;align-items:center;gap:12px;padding:0 18px;height:40px;font-size:1rem;font-weight:500}
+.sheet svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sheet .hit{background:#d4ffe2;color:#00653f;font-weight:800}
+.a1,.a2{position:absolute;filter:drop-shadow(0 2px 2px #08194355);z-index:2}
+.a1{top:31px;right:23px;width:52px;height:51px;animation:a1 var(--time) infinite}
+.a2{bottom:40px;right:5%;width:55px;height:48px;opacity:0;animation:a2 var(--time) infinite}
+@keyframes dim{0%,42%,100%{opacity:0}50%,92%{opacity:.45}}
+@keyframes sheet{0%,44%,100%{transform:translateY(105%)}54%,92%{transform:translateY(0)}}
+@keyframes a1{0%,40%{opacity:1;transform:translate(0,0)}10%,30%{transform:translate(6px,-6px)}45%,100%{opacity:0}}
+@keyframes a2{0%,53%,96%,100%{opacity:0}59%,92%{opacity:1}67%,83%{transform:translateX(-12px)}}
+.guide-controls{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:.82rem;color:#a7cabb;margin:0 3px 7px;min-height:44px}
+#toggle{display:flex;align-items:center;gap:6px;font-weight:700;min-height:44px;color:#e0faeb}
+#toggle:before{content:"";width:3px;height:11px;border-inline:3px solid currentColor}
+.paused #toggle:before{width:0;height:0;border:6px solid transparent;border-right:none;border-left:9px solid currentColor}
+.paused .guide *{animation-play-state:paused!important}
+.actions{display:grid;grid-template-columns:1.22fr 1fr;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:55px;font-weight:800;border-radius:14px}
+.primary{background:linear-gradient(#fff33d,#ffde0e);color:var(--ink);box-shadow:0 4px 0 #c99308;font:400 1.55rem Battle,Impact,sans-serif;text-transform:uppercase}
+.ghost{background:#103d31;border:1px solid #488a6d}
+.btn:hover{filter:brightness(1.1)}
+.btn:active{transform:translateY(2px)}
+#status,footer{text-align:center;color:#daffe2;font-size:.84rem;margin:18px 0 0}
+footer{margin-top:12px;color:#9ab8ac}
+#fallback{width:100%;font:inherit;border-radius:8px;padding:.65em;margin-top:10px;color:#071b45;background:white;border:none}
+
+@media(max-width:460px){
+ main{padding-inline:13px}.steps{padding:22px 12px}.step{gap:9px;font-size:1rem}.tag{letter-spacing:.06em}
+ .a1{width:42px}.sub{font-size:1rem}.guide-controls{font-size:.825rem}.primary{font-size:1.46rem}
+}
+@media(max-width:360px){
+ .actions{gap:8px}.btn{gap:5px}.primary{font-size:1.3rem}.a2{width:42px;right:1%}
+ .step{gap:7px}.step b{width:26px;height:26px}.a1{width:32px;right:20px;top:23px}
+ header{gap:8px}.tag{padding-left:8px;font-size:.81rem}.guide-controls{font-size:.79rem}
+}
+@media(max-width:799px){
+ header{margin-right:92px}
+ .tag{font-size:.8rem;letter-spacing:.04em}
+ #lang{padding:3px 7px}
+}
+@media(max-width:389px){.tag{display:none}.ghost{font-size:.922rem}}
+@media(max-width:799px) and (max-height:900px){header{min-height:61px}}
+@media(min-width:630px) and (orientation:portrait){main{width:min(85%,610px)}}
+@media(min-width:900px) and (orientation:landscape){
+ main{width:min(96%,1260px);display:grid;grid-template-columns:1.29fr 1fr;column-gap:4.5%;align-items:center;padding:80px 24px 38px}
+ header{margin-bottom:18px}.brand{font-size:2.5rem}.tag{font-size:1rem}
+ h1{text-align:left;margin:0 0 12px;font-size:clamp(2.35rem,4.25vw,3.38rem)}
+ .sub{text-align:left;font-size:1.125rem;margin-bottom:20px}
+ footer{grid-column:1/-1;margin-top:42px}.pointer{right:20px;top:7px}
+}
+@media(max-height:750px) and (max-width:540px){
+ main{padding-block:9px}header{margin-bottom:8px}h1{margin:14px 0 5px}.sub{margin-bottom:12px}
+ .demo{min-height:130px}.bar{height:42px}.guide-controls{margin-bottom:2px}
+ .btn{min-height:50px}.sheet div{height:36px}.a2{bottom:35px}.steps{padding-block:15px}
+}
+@media(prefers-reduced-motion:reduce){body:not(.playing) .guide *{animation:none}}
+
+
+
+</style>
+</head>
+<body>
+<div class="pointer" aria-hidden="true">
+<svg class="arrow" viewBox="0 0 60 60"><path d="M30 5 53 30H39V54H21V30H7Z"/></svg>
+<span>TAP HERE</span></div>
+<main>
+<section class="event" aria-label="Avengers Doomsday">
+<header><span class="brand">FORTNITE</span><span class="tag">FAN EVENT</span><button id="lang" type="button" lang="es" aria-label="Ver en español">ES</button></header>
+<div class="hero" role="img" aria-label="Avengers Doomsday">
+<div class="sky"></div><div class="glow"></div>
+<img class="doom" src="doom.png" alt="">
+<svg viewBox="0 0 800 450" aria-hidden="true" class="art">
+<defs>
+<linearGradient id="steel" x2="0" y2="1">
+<stop stop-color="#faffea"/><stop offset=".25" stop-color="#e9fff4"/><stop offset=".49" stop-color="#95c7ad"/><stop offset=".51" stop-color="#456555"/><stop offset=".8" stop-color="#f1fff2"/><stop offset="1" stop-color="#7cb090"/>
+</linearGradient>
+<linearGradient id="crystal" x1="0" y1=".92" x2="1" y2=".1">
+<stop stop-color="#006831"/><stop offset=".34" stop-color="#00bf56"/><stop offset=".52" stop-color="#29ee67"/><stop offset=".53" stop-color="#78ff84"/><stop offset="1" stop-color="#efffb7"/>
+</linearGradient>
+<path id="piece" d="M1 5Q1 1 5 1H31Q37 1 32 -8C24 -29 64 -29 55 -8Q51 1 57 1H83Q87 1 87 5V30Q87 36 96 32C118 23 118 64 96 54Q87 50 87 56V82Q87 86 83 86H57Q51 86 55 77C64 55 24 55 32 77Q36 86 30 86H5Q1 86 1 82V56Q1 50 10 54C31 64 31 23 10 32Q1 36 1 30Z"/>
+<g id="tile" stroke-linejoin="round">
+<use href="#piece" y="7" fill="#008344" stroke="#36d674" stroke-width="2"/>
+<use href="#piece" fill="url(#crystal)" stroke="#defea6" stroke-width="2.5"/>
+</g>
+<g id="word" transform="translate(65 126) skewX(-10)">
+<path d="M-5 119L45 -9H78V80L54 60V31L37 79H54V69L80 90L54 111V101H29L22 119Z"/>
+<path d="M56 109L78 97V134H56Z"/>
+<text x="80" y="105" font-family="Battle,Impact,sans-serif" font-size="106" textLength="347" lengthAdjust="spacingAndGlyphs">VENGERS</text>
+</g>
+</defs>
+<g class="tiles">
+<use href="#tile" transform="translate(451 35) rotate(24) scale(.53)"/>
+<use href="#tile" transform="translate(21 368) rotate(-19) scale(.74)"/>
+<use href="#tile" transform="translate(375 381) rotate(19) scale(.54)"/>
+<use href="#tile" transform="translate(668 316) rotate(-16) scale(1)"/>
+<use href="#tile" transform="translate(737 100) rotate(15) scale(.36)"/>
+</g>
+<g class="logo">
+<circle cx="109" cy="190" r="81" stroke="url(#steel)" stroke-width="11" fill="none" stroke-dasharray="391 120" transform="rotate(50 109 190)"/>
+<use href="#word" y="6" fill="#1e5135" stroke="#061a12" stroke-width="6"/>
+<use href="#word" fill="url(#steel)" stroke="#e3ffde" stroke-width="1.7"/>
+<text x="97" y="333" fill="#b5ff5b" font-family="Battle,Impact,sans-serif" font-size="63" letter-spacing="8" textLength="331" lengthAdjust="spacingAndGlyphs">DOOMSDAY</text>
+</g>
+</svg>
+</div>
+
+</section>
+<section class="instructions">
+<h1>How to activate the<br><span>puzzle event</span> in Fortnite</h1>
+<p class="sub">On TikTok? Open this page in your browser.</p>
+<div class="guide">
+  <div class="bar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2q-9 10 0 20 9-10 0-20"/></svg><strong>Avengers Doomsday</strong><span class="dots">•••</span></div>
+  <div class="demo">
+    <div class="steps">
+      <div class="step"><b>1</b><span>Tap <strong>•••</strong> at the top right.</span></div>
+      <div class="step"><b>2</b><span>Select <strong class="browser">Open in browser</strong>.</span></div>
+    </div>
+    <div class="dim" aria-hidden="true"></div>
+    <div class="sheet" aria-hidden="true">
+      <div><svg viewBox="0 0 24 24"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg><span id="flag">Report</span></div>
+      <div class="hit"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16 8l-2.5 5.5L8 16l2.5-5.5z"/></svg><span class="browser">Open in browser</span></div>
+      <div><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span id="menuCopy">Copy link</span></div>
+    </div>
+    <svg class="arrow a2" aria-hidden="true" viewBox="0 0 70 56"><path d="M6 28 30 6V20H64V36H30V50Z"/></svg>
+  </div>
+  <svg class="arrow a1" aria-hidden="true" viewBox="0 0 64 64"><path d="M58 5 55 42 44 31 17 58 6 47 33 20 22 9Z"/></svg>
+</div>
+<div class="guide-controls"><span>Menu options may vary.</span><button id="toggle" type="button">Pause guide</button></div>
+<div class="actions">
+  <a class="btn primary" id="go" href="#status">Continue here</a>
+  <button class="btn ghost" id="copy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 16Q2 16 2 13V5Q2 2 5 2H13Q16 2 16 5"/></svg><span>Copy link</span></button>
+</div>
+<p id="status" role="status" hidden></p>
+<input id="fallback" type="url" aria-label="Event link" readonly hidden>
+</section>
+<footer>Unofficial fan event · No in-game rewards</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const statusLine=$("#status"),go=$("#go"),copy=$("#copy"),field=$("#fallback"),toggle=$("#toggle"),lang=$("#lang");
+let spanish=new URLSearchParams(location.search).get('lang')==='es';
+const choose=(en,es)=>spanish?es:en;
+const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let paused=reduced;
+function updatePause(){
+ toggle.textContent=paused?choose("Play guide","Ver guía"):choose("Pause guide","Pausar guía");
+ document.body.classList.toggle("paused",paused);
+}
+function render(){
+ document.documentElement.lang=spanish?'es':'en';
+ lang.textContent=choose("ES","EN");
+ lang.lang=choose("es","en");
+ lang.setAttribute("aria-label",choose("Ver en español","View in English"));
+ $('.tag').textContent=choose("FAN EVENT","EVENTO FAN");
+ $('.pointer span').textContent=choose("TAP HERE","TOCA AQUÍ");
+ $('h1').innerHTML=choose("How to activate the<br><span>puzzle event</span> in Fortnite","Cómo activar el <span>evento<br>del puzzle</span> en Fortnite");
+ $('.sub').textContent=choose("On TikTok? Open this page in your browser.","¿Estás en TikTok? Abre la página en tu navegador.");
+ $('.step:first-child span').innerHTML=choose("Tap <strong>•••</strong> at the top right.","Toca <strong>•••</strong> arriba a la derecha.");
+ const label=ios?choose("Open in Safari","Abrir en Safari"):choose("Open in browser","Abrir en el navegador");
+ $('.step:last-child span').innerHTML=choose('Select ','Elige ')+'<strong>'+label+'</strong>.';
+ $('.hit .browser').textContent=label;
+ $('#flag').textContent=choose('Report','Denunciar');
+ $('#menuCopy').textContent=copy.querySelector('span').textContent=choose('Copy link','Copiar enlace');
+ $('.guide-controls span').textContent=choose("Menu options may vary.","El menú puede variar.");
+ go.textContent=choose('Continue here','Continuar aquí');
+ field.setAttribute('aria-label',choose('Event link','Enlace del evento'));
+ $('footer').textContent=choose("Unofficial fan event · No in-game rewards","Evento no oficial de fans · Sin premios en el juego");
+ field.hidden=statusLine.hidden=true;updatePause();
+}
+lang.onclick=()=>{spanish=!spanish;render()};
+function report(message){
+ statusLine.hidden=false;statusLine.textContent=message;
+ statusLine.scrollIntoView({block:"nearest"});
+}
+function pending(e){e.preventDefault();report(choose("Preview only. The event link hasn’t been added yet.","Vista previa. Falta añadir el enlace del evento."))}
+if(destination){
+ go.href=field.value=destination;
+ copy.onclick=async()=>{
+   try{
+     await navigator.clipboard.writeText(destination);
+     copy.querySelector("span").textContent=choose("Link copied!","¡Copiado!");
+     field.hidden=true;
+     report(choose("Paste the link into Safari or Chrome.","Pega el enlace en Safari o Chrome."));
+   }catch{
+     report(choose("Press and hold the link to copy it.","Mantén pulsado el enlace para copiarlo."));
+     field.hidden=false;field.focus();field.select();field.setSelectionRange(0,field.value.length);
+   }
+ };
+}else{go.onclick=copy.onclick=pending}
+field.onclick=()=>field.select();
+toggle.onclick=()=>{paused=!paused;document.body.classList.add("playing");updatePause()};
+render();
+
+</script>
+</body>
+</html>
